@@ -7,7 +7,11 @@ Stdlib only. No network, no clock, no randomness.
 import os
 from pathlib import Path
 
-WORD = "Mondaze"
+# The word is a blend of its two halves: the day, and the daze it leaves.
+DAY = "Monda"
+DAZE = "ze"
+
+WORD = DAY + DAZE
 
 
 def main() -> None:
